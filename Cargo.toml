@@ -1,0 +1,11 @@
+[package]
+name = "simple-todos"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { version = "0.30.0", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+actix-web = "4.4.0"
+serde_json = "1.0"
+dotenv = "0.15.0"
